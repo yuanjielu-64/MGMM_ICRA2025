@@ -1,0 +1,8 @@
+.git
+.idea
+pythonScripts/figures
+data/path/*_5
+data/Obstacles/*_5
+data/Instances/*Grids5
+Dockerfile
+.dockerignore
